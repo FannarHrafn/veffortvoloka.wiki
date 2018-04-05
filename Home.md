@@ -1,0 +1,2 @@
+# Verkefna lýsing
+Ég er að hugsa um að vinna einn á vef sem mun aðalega sjá um að hýsa javascript lokaverkefnið og kannski download links fyrir leikjaforritun leikina þar sem þeir munu ekki virka í browser. TBC
