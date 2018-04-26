@@ -1,8 +1,7 @@
 # Verkefna lýsing
-Ég er að hugsa um að vinna einn á vef sem mun aðalega sjá um að hýsa javascript lokaverkefnið og kannski download links fyrir leikjaforritun leikina þar sem þeir munu ekki virka í browser.
+Ég er að hugsa um að vinna einn á vef sem mun aðalega sjá um að hýsa leikjaforritunar leikina sem eru sjálfir javascript leikir sem virka í broswer, það mun þá vera heimasíða sem mun innihalda upplýsingar og hlekki að leikjunum.
 
-Ég ætla að nota semantic fyrir templates og python fyrir routing, lítið um gagnagrunni nema skrár fyrir semantic teljist sem gagnagrunnur annars ætti þetta að vera frekar létt síða ekki nema tvær þrjár síður, þá index og javascript síða og þriðja síðan fyrir downloads á leikjaforritun eða bara engin index og bara hinar tvær.
+Ég ætla að troða javascript inn í síðuna sjálfa með því að hafa einhvern search filter til dæmis eða annað slíkt.
 
-Ég býst við að mesta vinnan hér mun vera að fá javascript verkefnið til að virka í browser og búa til downloads.
-
-downloads verða annað hvort bein eða ef ég er ekki að ná því þá bara linka í external síður fyrir download
+# Tungumál/database
+Fyrir síðuna verður þetta semantic html/css með einhverju javascript inn á milli, leikirnir nota database sem kallast "RPG Maker MV", þetta er nýjasta gerðin sem var gerð til að færa leikjavélina frá Ruby yfir á javascript/html svo að það væri hægt að gera leiki og láta þá á hvaða tæki sem er, vef vafrar innifalnir.
