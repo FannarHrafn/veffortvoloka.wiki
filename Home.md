@@ -1,5 +1,6 @@
 # Verkefna lýsing
 Ég er að hugsa um að vinna einn á leikjaneti sem mun aðalega sjá um að hýsa leikjaforritunar leikina sem eru sjálfir javascript leikir sem virka í broswer, það mun þá vera heimasíða sem mun innihalda upplýsingar og hlekki að leikjunum.
+Þetta er þá  allt internal leikir búnir til af mér sem sagt
 
 Ég ætla að troða javascript inn í síðuna sjálfa með því að hafa einhvern search filter til dæmis eða annað slíkt.
 
